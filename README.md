@@ -36,6 +36,7 @@ Industry concepts to learn:
 ## POS & ordering
 
 - [Floreant POS](https://github.com/floreant) - Open-source restaurant POS (Java).
+- [Posnic](https://github.com/Posnic/POS) - Offline-first open source POS and billing software for restaurants and retail, with an [official website](https://www.posnic.com/).
 - [unicenta oPOS](https://github.com/jjg/unicenta) - Forks of the popular openbravo POS.
 - [POS-related schemas (NRF ARTS)](https://nrf.com/resources/retail-technology-standards) - Industry data exchange formats.
 - [Toast / Square / Lightspeed APIs](https://developer.toasttab.com/) - Closed-source but documented; community wrappers exist.
