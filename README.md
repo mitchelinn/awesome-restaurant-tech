@@ -20,6 +20,7 @@ This list excludes consumer-facing apps (delivery aggregators, review platforms,
 
 - [menu-pricing-calc](https://github.com/mitchelinn/menu-pricing-calc) - Calculate menu prices from ingredient costs, recipe yields, target food cost %.
 - [Open Cookbook](https://github.com/topics/cookbook) - Various community recipe-management projects.
+- [Order Split supplier price check](https://github.com/vvsilky/order-split-skills) - Compare quoted and invoiced costs per bottle or gram, separating price increases from extra stock bought in whole cases.
 - [pricedrop](https://github.com/topics/menu-engineering) - Various menu-engineering experiments.
 
 Industry concepts to learn:
